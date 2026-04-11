@@ -67,7 +67,7 @@ body {
   font-size: 180px;          /* larger to fill container */
   line-height: 1;
   opacity: 1;
-  transform: scale(1);
+  transform: scale(1.01);
 }
 
 /* Letters as blocks */
@@ -77,11 +77,11 @@ body {
 
 /* Adjustable offsets (in em = relative to font size) */
 .short .m {
-  transform: translate(0.1em, 0.35em);
+  transform: translate(0.125em, 0.35em);
 }
 
 .short .w {
-  transform: translate(0.0em, -0.5em);
+  transform: translate(0.0em, -0.53em);
 }
 
 /* ---------- FULL NAME (HIDDEN INITIALLY) ---------- */
